@@ -1,0 +1,24 @@
+propose:
+  description: >
+    Estas proponiendo el tema {tema}
+    Crea un argumento claro a favor del tema se muy convicente.
+  expected_output: >
+    Tu argumento claro a favor del tema de manera concisa
+  agent: debater
+  output_file: output/propose.md
+
+oppose:
+  description: >
+    Estas encontra del tema {tema}
+    Crea un argumento claro a encontra del tema se muy convicente.
+  expected_output: >
+    Tu argumento claro a encontra del tema de manera concisa
+  agent: debater
+  
+decide:
+  description: >
+    Revisar los argumentos de los oradores y decidir el ganador del debate.
+  expected_output: >
+    Tu decision sobre cual lado es mas convicente y por que
+  agent: judge
+  output_file: output/decide.md
